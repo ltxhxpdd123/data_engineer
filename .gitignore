@@ -1,0 +1,10 @@
+.DS_Store
+
+/.venv
+/.idea
+/.vscode
+/.cursor
+.pytest_cache
+.mypy_cache
+**/__pycache__
+
